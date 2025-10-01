@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Paws & Care Veterinary Clinic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <h2 class="text-green m-0"><i class="bi bi-heart-pulse"></i> Paws & Care</h2>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-green" href="appointment.html">Book Appointment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Schedule Your Pet's Visit</h1>
+                    <p class="lead">Book an appointment with our experienced veterinary team</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="py-5 bg-light-green">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="bg-white p-4 p-md-5 appointment-form">
+                        <h2 class="text-center text-green mb-4">Appointment Request</h2>
+                        <p class="text-center mb-5">Please fill out the form below to request an appointment. We'll contact you to confirm your booking.</p>
+                        
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="petName" class="form-label">Pet's Name</label>
+                                    <input type="text" class="form-control" id="petName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="petType" class="form-label">Pet Type</label>
+                                    <select class="form-select" id="petType" required>
+                                        <option value="" selected disabled>Select pet type</option>
+                                        <option value="dog">Dog</option>
+                                        <option value="cat">Cat</option>
+                                        <option value="bird">Bird</option>
+                                        <option value="rabbit">Rabbit</option>
+                                        <option value="reptile">Reptile</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="petBreed" class="form-label">Breed (if known)</label>
+                                    <input type="text" class="form-control" id="petBreed">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="appointmentDate" class="form-label">Preferred Date</label>
+                                    <input type="date" class="form-control" id="appointmentDate" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="appointmentTime" class="form-label">Preferred Time</label>
+                                    <select class="form-select" id="appointmentTime" required>
+                                        <option value="" selected disabled>Select time</option>
+                                        <option value="morning">Morning (8am-12pm)</option>
+                                        <option value="afternoon">Afternoon (1pm-5pm)</option>
+                                        <option value="evening">Evening (5pm-7pm)</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="service" class="form-label">Service Needed</label>
+                                    <select class="form-select" id="service" required>
+                                        <option value="" selected disabled>Select service</option>
+                                        <option value="wellness">Wellness Exam</option>
+                                        <option value="vaccination">Vaccinations</option>
+                                        <option value="dental">Dental Care</option>
+                                        <option value="surgery">Surgery</option>
+                                        <option value="emergency">Emergency Care</option>
+                                        <option value="grooming">Grooming</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="notes" class="form-label">Additional Notes</label>
+                                    <textarea class="form-control" id="notes" rows="3" placeholder="Please describe any symptoms or concerns..."></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                        <label class="form-check-label" for="agreeTerms">
+                                            I agree to the <a href="#" class="text-green">Terms of Service</a> and <a href="#" class="text-green">Privacy Policy</a>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">Request Appointment</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Expect -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-green">What to Expect</h2>
+                <p class="lead">Your pet's visit with us</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-green bg-opacity-10 rounded-circle d-inline-flex p-3 mb-3">
+                                <i class="bi bi-calendar-check fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">1. Schedule</h4>
+                            <p>Book your appointment online or by phone. We'll confirm your visit and send reminders.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-green bg-opacity-10 rounded-circle d-inline-flex p-3 mb-3">
+                                <i class="bi bi-clipboard-pulse fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">2. Check-In</h4>
+                            <p>Arrive 10 minutes early to complete paperwork. Our staff will greet you and your pet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-green bg-opacity-10 rounded-circle d-inline-flex p-3 mb-3">
+                                <i class="bi bi-heart-pulse fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">3. Examination</h4>
+                            <p>Our veterinarian will examine your pet, discuss findings, and recommend treatment options.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Notice -->
+    <section class="py-5 bg-warning bg-opacity-10">
+        <div class="container py-3">
+            <div class="alert alert-warning d-flex align-items-center" role="alert">
+                <i class="bi bi-exclamation-triangle-fill fs-3 me-3"></i>
+                <div>
+                    <h4 class="alert-heading">Emergency Care Available</h4>
+                    <p class="mb-0">For urgent medical needs outside regular hours, please call our emergency line at <strong>(555) 987-6543</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h3 class="text-green mb-3"><i class="bi bi-heart-pulse"></i> Paws & Care</h3>
+                    <p>Providing compassionate veterinary care for your beloved pets since 2010.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="https://www.facebook.com/share/19rkdQMF5i/" class="text-white"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="https://www.instagram.com/opeyemialaba_/" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="https://x.com/opeyemialaba_" class="text-white"><i class="bi bi-twitter fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-green mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="appointment.html" class="text-white text-decoration-none">Appointments</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="text-green mb-3">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> 420 Alade Ave St Lagos, KJA 100271</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> (816) 337-4487</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> pawscareenquires@gmail.com</li>
+                        <li><i class="bi bi-clock me-2"></i> Mon-Fri: 8am-6pm</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="text-green mb-3">Emergency</h5>
+                    <p>For after-hours emergencies, please call:</p>
+                    <p class="fw-bold">(555) 987-6543</p>
+                    <p>24/7 Emergency Services Available</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 Paws & Care Veterinary Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

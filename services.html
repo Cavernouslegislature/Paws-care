@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Paws & Care Veterinary Clinic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0, 100, 0, 0.7), rgba(0, 100, 0, 0.7)), url('http://static.photos/nature/1200x630/45');
+            background-size: cover;
+            background-position: center;
+            min-height: 50vh;
+        }
+        .btn-primary {
+            background-color: #006400;
+            border-color: #006400;
+        }
+        .btn-primary:hover {
+            background-color: #004d00;
+            border-color: #004d00;
+        }
+        .bg-light-green {
+            background-color: #f0fff0;
+        }
+        .text-green {
+            color: #006400;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,100,0,0.1);
+        }
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            background-color: rgba(0,100,0,0.1);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <h2 class="text-green m-0"><i class="bi bi-heart-pulse"></i> Paws & Care</h2>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-green" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="appointment.html">Book Appointment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-green" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Our Veterinary Services</h1>
+                    <p class="lead">Comprehensive care for your pet's health and wellbeing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-green">Comprehensive Care Services</h2>
+                <p class="lead">We offer a full range of veterinary services to keep your pets healthy</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 service-card border-0 shadow-sm rounded-3">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="bi bi-heart-pulse fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">Preventive Care</h4>
+                            <p class="mb-4">Regular wellness exams help detect potential health issues before they become serious.</p>
+                            <ul class="text-start ps-4">
+                                <li class="mb-2">Annual wellness exams</li>
+                                <li class="mb-2">Vaccinations</li>
+                                <li class="mb-2">Parasite prevention</li>
+                                <li>Nutritional counseling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 service-card border-0 shadow-sm rounded-3">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="bi bi-bandaid fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">Surgical Services</h4>
+                            <p class="mb-4">Our surgical suite is equipped to perform a variety of procedures with the highest standards.</p>
+                            <ul class="text-start ps-4">
+                                <li class="mb-2">Spay and neuter</li>
+                                <li class="mb-2">Soft tissue surgery</li>
+                                <li class="mb-2">Orthopedic surgery</li>
+                                <li>Emergency surgery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 service-card border-0 shadow-sm rounded-3">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="bi bi-droplet fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">Dental Care</h4>
+                            <p class="mb-4">Dental health is vital to your pet's overall wellbeing and quality of life.</p>
+                            <ul class="text-start ps-4">
+                                <li class="mb-2">Dental exams</li>
+                                <li class="mb-2">Teeth cleaning</li>
+                                <li class="mb-2">Tooth extractions</li>
+                                <li>Oral surgery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 service-card border-0 shadow-sm rounded-3">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="bi bi-prescription fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">Internal Medicine</h4>
+                            <p class="mb-4">Diagnosing and treating complex medical conditions affecting internal organs.</p>
+                            <ul class="text-start ps-4">
+                                <li class="mb-2">Endocrinology</li>
+                                <li class="mb-2">Gastroenterology</li>
+                                <li class="mb-2">Cardiology</li>
+                                <li>Neurology</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 service-card border-0 shadow-sm rounded-3">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="bi bi-activity fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">Diagnostics</h4>
+                            <p class="mb-4">Advanced diagnostic tools for accurate assessment of your pet's health.</p>
+                            <ul class="text-start ps-4">
+                                <li class="mb-2">Digital radiography</li>
+                                <li class="mb-2">Ultrasound</li>
+                                <li class="mb-2">Laboratory testing</li>
+                                <li>Microscopy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 service-card border-0 shadow-sm rounded-3">
+                        <div class="card-body text-center p-4">
+                            <div class="service-icon">
+                                <i class="bi bi-ambulance fs-1 text-green"></i>
+                            </div>
+                            <h4 class="text-green">Emergency Care</h4>
+                            <p class="mb-4">Immediate medical attention for urgent health concerns and injuries.</p>
+                            <ul class="text-start ps-4">
+                                <li class="mb-2">24/7 emergency line</li>
+                                <li class="mb-2">Trauma care</li>
+                                <li class="mb-2">Toxicology</li>
+                                <li>Critical care</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-5 bg-light-green">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-green">Service Pricing</h2>
+                <p class="lead">Transparent pricing for common veterinary services</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h4 class="text-green mb-3">Wellness Exam</h4>
+                            <h3 class="fw-bold mb-3">$65</h3>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">Comprehensive physical exam</li>
+                                <li class="mb-2">Health assessment</li>
+                                <li>Nutritional counseling</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h4 class="text-green mb-3">Vaccinations</h4>
+                            <h3 class="fw-bold mb-3">$25-$45</h3>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">Core vaccines</li>
+                                <li class="mb-2">Non-core vaccines</li>
+                                <li>Rabies vaccination</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h4 class="text-green mb-3">Dental Cleaning</h4>
+                            <h3 class="fw-bold mb-3">$250-$400</h3>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">Teeth cleaning</li>
+                                <li class="mb-2">Oral examination</li>
+                                <li>Anesthesia included</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h4 class="text-green mb-3">Spay/Neuter</h4>
+                            <h3 class="fw-bold mb-3">$200-$350</h3>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">Surgical procedure</li>
+                                <li class="mb-2">Anesthesia</li>
+                                <li>Post-op care</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <p class="mb-4">*Prices are estimates and may vary based on your pet's specific needs.</p>
+                <a href="contact.html" class="btn btn-outline-primary me-2">Contact for Exact Pricing</a>
+                <a href="appointment.html" class="btn btn-primary">Book Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-green text-white">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold mb-3">Have Questions About Our Services?</h2>
+                    <p class="lead mb-0">Our team is happy to discuss your pet's specific needs and recommend the best care options.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <a href="contact.html" class="btn btn-success btn-lg px-4">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h3 class="text-green mb-3"><i class="bi bi-heart-pulse"></i> Paws & Care</h3>
+                    <p>Providing compassionate veterinary care for your beloved pets since 2010.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="https://www.facebook.com/share/19rkdQMF5i/" class="text-white"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="https://www.instagram.com/opeyemialaba_/" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="https://x.com/opeyemialaba_" class="text-white"><i class="bi bi-twitter fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-green mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="appointment.html" class="text-white text-decoration-none">Appointments</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="text-green mb-3">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> 420 Alade Ave St Lagos, KJA 100271</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> (816) 337-4487</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> pawscareenquires@gmail.com</li>
+                        <li><i class="bi bi-clock me-2"></i> Mon-Fri: 8am-6pm</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="text-green mb-3">Emergency</h5>
+                    <p>For after-hours emergencies, please call:</p>
+                    <p class="fw-bold">(555) 987-6543</p>
+                    <p>24/7 Emergency Services Available</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 Paws & Care Veterinary Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
